@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.open-btn {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-overlay.show {
+  display: flex;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.close-btn {
+  margin-top: 16px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
